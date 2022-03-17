@@ -32,6 +32,8 @@
  
  The setup flow allows the operator to define the Thetis IP and port addresses, and fill out a table of autodrive levels by band, including a value for digital mode power cutback from those levels in percent.
  
+ Thetis network settings are saved in c:\node-red\thetis_settings.json, and autodrive levels are saved in c:\node-red\autodrive_settings.json. The directory will be created if it is missing.
+  
  Developed under node 16.12.0 and npm 8.1.0.
 
 ![Capture4](https://user-images.githubusercontent.com/100238155/158887061-1517bc3a-6ef5-448c-9c5f-62f1b5a9692b.JPG)
